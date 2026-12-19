@@ -1,0 +1,11 @@
+entrypoint = "server/index.mjs"
+run = "npm run build && env NODE_ENV=production API_PORT=3000 SQLITE_DB_PATH=/tmp/friends-bakery.sqlite LOCAL_MEDIA_DIR=/tmp/friends-bakery-uploads npm start"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[deployment]
+deploymentTarget = "autoscale"
+build = "npm ci --include=dev && npm run build"
+run = "env NODE_ENV=production API_PORT=3000 SQLITE_DB_PATH=/tmp/friends-bakery.sqlite LOCAL_MEDIA_DIR=/tmp/friends-bakery-uploads npm start"
