@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720">
+  <rect width="900" height="720" fill="#fff3dc"/>
+  <path d="M0 525 C220 465 650 510 900 445 V720 H0Z" fill="#e9c99d"/>
+  <ellipse cx="450" cy="585" rx="340" ry="48" fill="#9c5b2e" opacity=".18"/>
+  <path d="M108 435c0-106 82-188 184-188s184 82 184 188v71H108z" fill="#c77732"/>
+  <path d="M145 419c0-83 66-148 147-148s147 65 147 148v39H145z" fill="#e8aa58"/>
+  <path d="M215 302c-13 34-18 66-14 102m91-130c-12 37-16 72-12 108m91-92c-10 33-14 63-11 93" fill="none" stroke="#fff0cb" stroke-linecap="round" stroke-width="16"/>
+  <circle cx="620" cy="410" r="152" fill="#6c351d"/>
+  <circle cx="620" cy="410" r="131" fill="#d58a45"/>
+  <circle cx="579" cy="369" r="17" fill="#57301d"/>
+  <circle cx="671" cy="356" r="15" fill="#57301d"/>
+  <circle cx="630" cy="429" r="18" fill="#57301d"/>
+  <circle cx="561" cy="462" r="14" fill="#57301d"/>
+  <circle cx="699" cy="469" r="17" fill="#57301d"/>
+  <circle cx="636" cy="324" r="13" fill="#57301d"/>
+  <path d="M255 568h382" stroke="#8a481f" stroke-linecap="round" stroke-width="10" opacity=".35"/>
+  <text x="450" y="654" fill="#572914" font-family="Georgia,serif" font-size="32" text-anchor="middle">Fresh from the bakery</text>
+</svg>

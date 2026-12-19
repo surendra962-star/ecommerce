@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <rect width="600" height="750" fill="#e7dfcf"/>
+  <path d="M90 150 C180 110 220 190 300 150 C380 110 420 190 510 150 V620 C420 660 380 580 300 620 C220 660 180 580 90 620Z" fill="#b9b08f"/>
+  <path d="M90 330 C180 290 220 370 300 330 C380 290 420 370 510 330" fill="none" stroke="#ede7da" stroke-width="18"/>
+  <path d="M90 430 C180 390 220 470 300 430 C380 390 420 470 510 430" fill="none" stroke="#ede7da" stroke-width="18"/>
+  <path d="M90 530 C180 490 220 570 300 530 C380 490 420 570 510 530" fill="none" stroke="#ede7da" stroke-width="18"/>
+</svg>

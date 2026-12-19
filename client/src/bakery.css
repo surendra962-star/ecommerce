@@ -1,0 +1,628 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #382015;
+  background: #fff7eb;
+  --paper: #fff7eb;
+  --deep: #f0dfc8;
+  --olive: #5a2c15;
+  --rust: #b94a1e;
+  --muted: #775c49;
+  --line: rgba(68, 38, 21, .18);
+}
+
+.announcement {
+  background: #552510;
+  color: #fff4e3;
+}
+
+.site-header {
+  background: #fffaf2;
+}
+
+.wordmark {
+  color: #572914;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+.wordmark span {
+  color: #9a4a22;
+}
+
+.button-dark {
+  color: #fff7eb;
+  background: #572914;
+  border-color: #572914;
+}
+
+.button-dark:hover {
+  background: #a63e19;
+  border-color: #a63e19;
+}
+
+.bakery-hero {
+  padding-block: 28px 44px;
+}
+
+.bakery-banner {
+  width: 100%;
+  height: auto;
+  background: #efcf9d;
+}
+
+.bakery-intro {
+  display: grid;
+  grid-template-columns: 1fr minmax(220px, .42fr);
+  gap: 48px;
+  align-items: end;
+  padding: 48px 4px 12px;
+}
+
+.bakery-intro h1 {
+  margin: 0;
+  font: 400 clamp(44px, 6vw, 78px)/.98 Georgia, serif;
+  letter-spacing: -.05em;
+}
+
+.bakery-intro h1 em {
+  color: #a6421d;
+  font-weight: 400;
+}
+
+.bakery-intro .lead {
+  margin-block: 18px 22px;
+}
+
+.bakery-visit {
+  border-left: 2px solid #d59a4e;
+  padding: 8px 0 8px 22px;
+  color: #5c3924;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.bakery-visit strong {
+  color: #512610;
+  font: 700 18px Georgia, serif;
+}
+
+.bakery-visit p {
+  margin: 9px 0 2px;
+}
+
+.bakery-visit a {
+  font-weight: 700;
+}
+
+.bakery-values {
+  grid-template-columns: repeat(4, 1fr);
+  background: #6a351b;
+  color: #fff2dd;
+  border-color: #6a351b;
+}
+
+.bakery-values span + span {
+  border-color: #ffffff38;
+}
+
+.category-links a {
+  border-color: #d6b58c;
+  background: #fffaf2;
+  color: #5d2d17;
+}
+
+.story.bakery-story {
+  background: #572914;
+}
+
+.menu-coming-soon {
+  padding-block: 42px;
+  border-block: 1px solid var(--line);
+}
+
+.menu-coming-soon h2 {
+  margin: 0;
+  font: 400 clamp(32px, 4vw, 48px)/1.05 Georgia, serif;
+}
+
+.menu-coming-soon p:not(.eyebrow) {
+  color: var(--muted);
+}
+
+.cart-persistence {
+  margin: -18px 0 28px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.site-footer {
+  background: #fffaf2;
+  grid-template-columns: 1fr;
+  align-items: start;
+  gap: 12px;
+}
+
+.site-footer p {
+  margin: 0;
+  grid-column: 1 / -1;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: center;
+  font-size: 11px;
+}
+
+.footer-address {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.site-footer .footer-links,
+.site-footer small {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 1000px) {
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .bakery-intro {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding-top: 32px;
+  }
+
+  .bakery-visit {
+    border-left: 0;
+    border-top: 1px solid #d6b58c;
+    padding: 18px 0 0;
+  }
+}
+
+.variant-picker {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0;
+  border: 0;
+  padding: 0;
+}
+
+.variant-picker label {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.variant-picker label.selected {
+  border-color: var(--olive);
+  background: #fff;
+}
+
+.occasion-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.occasion-tags span,
+.bakery-ops {
+  border-top: 1px solid var(--line);
+  margin-top: 28px;
+  padding-top: 8px;
+}
+
+.bakery-ops .auth-card,
+.custom-message {
+  margin-top: 12px;
+}
+
+.marketplace-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: max-content minmax(180px, 1fr) max-content;
+  grid-template-areas:
+    "brand search actions"
+    "nav nav nav";
+  align-items: center;
+  gap: 12px 28px;
+  min-height: 0;
+  padding-block: 14px 0;
+  color: #fffaf2;
+  background: #48230f;
+  border-bottom: 0;
+  box-shadow: 0 3px 12px #29160e24;
+}
+
+.marketplace-header .wordmark {
+  grid-area: brand;
+  color: #fffaf2;
+}
+
+.marketplace-header .wordmark span {
+  color: #f0c58e;
+}
+
+.marketplace-search {
+  grid-area: search;
+  min-width: 0;
+  height: 44px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 6px;
+  background: #fffaf2;
+}
+
+.marketplace-search:focus-within {
+  outline: 3px solid #e5a84e;
+  outline-offset: 2px;
+}
+
+.marketplace-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 14px;
+  color: #382015;
+  font-size: 14px;
+}
+
+.marketplace-search button {
+  align-self: stretch;
+  padding-inline: 18px;
+  border: 0;
+  background: #e7a43c;
+  color: #382015;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.marketplace-search button:hover {
+  background: #f0b858;
+}
+
+.marketplace-header .header-actions {
+  grid-area: actions;
+  gap: 16px;
+}
+
+.marketplace-header .header-link {
+  color: #fffaf2;
+  font-size: 11px;
+  letter-spacing: .02em;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.marketplace-header .bag-link span {
+  border-color: #e7a43c;
+  color: #fffaf2;
+}
+
+.marketplace-header .main-nav {
+  grid-area: nav;
+  width: calc(100% + 48px);
+  justify-content: flex-start;
+  gap: 26px;
+  margin-inline: -24px;
+  padding: 11px 24px;
+  border-top: 1px solid #ffffff24;
+  background: #5b2b13;
+}
+
+.marketplace-header .main-nav a {
+  color: #fffaf2;
+  font-size: 11px;
+  letter-spacing: .02em;
+  text-transform: none;
+}
+
+.marketplace-header a:hover,
+.marketplace-header button:hover {
+  color: #ffd58c;
+}
+
+.marketplace-home .managed-banners {
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.marketplace-home .managed-banner {
+  overflow: hidden;
+  background: #f0dfc8;
+}
+
+.marketplace-home .bakery-banner {
+  max-height: 300px;
+  object-fit: cover;
+}
+
+.marketplace-intro {
+  padding: 34px 32px;
+  background: #fffaf2;
+  border: 1px solid #e5d3bc;
+  border-radius: 8px;
+}
+
+.marketplace-intro h1 {
+  font-size: clamp(42px, 5.5vw, 72px);
+}
+
+.marketplace-intro .bakery-visit {
+  border-left-color: #e7a43c;
+}
+
+.marketplace-benefits {
+  background: #6a351b;
+}
+
+.marketplace-categories {
+  padding-block: 52px 20px;
+}
+
+.marketplace-categories .category-links a {
+  flex: 1 1 170px;
+  min-height: 62px;
+  align-items: center;
+  border-radius: 6px;
+  font: 600 14px Arial, Helvetica, sans-serif;
+}
+
+.marketplace-shelf {
+  margin-block: 28px;
+  padding: 28px;
+  border: 1px solid #eadbc8;
+  border-radius: 8px;
+  background: #fffaf2;
+}
+
+.marketplace-shelf .section-heading {
+  margin-bottom: 20px;
+}
+
+.marketplace-shelf .section-heading h2 {
+  font-size: clamp(28px, 3vw, 38px);
+}
+
+.marketplace-shelf .product-image {
+  border-radius: 6px;
+}
+
+.marketplace-shelf .add-button {
+  border-radius: 5px;
+  background: #f4c66b;
+  border-color: #d7a64e;
+  color: #382015;
+}
+
+.marketplace-shelf .add-button:hover:not(:disabled) {
+  background: #eeb64d;
+}
+
+.product-card {
+  padding: 10px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+
+.product-card:hover {
+  transform: translateY(-2px);
+  border-color: #eadbc8;
+  box-shadow: 0 8px 20px #48230f10;
+}
+
+.product-card .product-image {
+  border-radius: 6px;
+}
+
+.product-card .product-meta {
+  min-height: 92px;
+  padding-block: 12px 6px;
+}
+
+.product-card .product-meta h3 {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  font: 600 15px/1.35 Arial, Helvetica, sans-serif;
+}
+
+.product-card .product-meta .eyebrow {
+  margin-bottom: 5px;
+  font-size: 8px;
+}
+
+.product-card .product-prices {
+  justify-items: start;
+  gap: 2px;
+}
+
+.product-availability {
+  min-height: 18px;
+  margin: 0 0 10px;
+  color: #47723a;
+  font-size: 11px;
+}
+
+.product-availability.out-of-stock {
+  color: #9a321e;
+}
+
+.product-card .save-product {
+  z-index: 1;
+  border-color: #e5d3bc;
+  color: #5b2b13;
+}
+
+.product-card .save-product.saved {
+  color: #b94a1e;
+}
+
+.site-footer {
+  border-top-color: #e5d3bc;
+}
+
+@media (max-width: 850px) {
+  .marketplace-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand actions"
+      "search search"
+      "nav nav";
+    gap: 12px 16px;
+    padding-top: 12px;
+  }
+
+  .marketplace-header .header-actions {
+    gap: 10px;
+  }
+
+  .marketplace-header .main-nav {
+    width: calc(100% + 32px);
+    gap: 20px;
+    margin-inline: -16px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-inline: 16px;
+  }
+
+  .marketplace-intro {
+    padding: 28px 24px;
+  }
+
+  .marketplace-shelf {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 560px) {
+  .marketplace-header .wordmark {
+    font-size: 16px;
+  }
+
+  .marketplace-header .wordmark span {
+    font-size: 7px;
+  }
+
+  .marketplace-header .header-actions {
+    width: auto;
+  }
+
+  .marketplace-header .header-link {
+    padding-inline: 3px;
+    font-size: 10px;
+  }
+
+  .marketplace-header .header-link[href="/order-lookup"] {
+    display: none;
+  }
+
+  .marketplace-search input {
+    font-size: 13px;
+  }
+
+  .marketplace-search button {
+    padding-inline: 14px;
+  }
+
+  .marketplace-home .managed-banners {
+    margin-inline: -16px;
+    margin-top: -1px;
+  }
+
+  .marketplace-home .bakery-banner {
+    max-height: 190px;
+  }
+
+  .marketplace-intro {
+    padding: 24px 18px;
+  }
+
+  .marketplace-intro h1 {
+    font-size: 46px;
+  }
+
+  .marketplace-categories {
+    padding-top: 40px;
+  }
+
+  .marketplace-categories .section-heading {
+    align-items: center;
+  }
+
+  .marketplace-categories .category-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .marketplace-categories .category-links a {
+    min-width: 0;
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .marketplace-shelf {
+    margin-block: 18px;
+    padding: 16px 10px;
+  }
+
+  .marketplace-shelf .section-heading {
+    padding-inline: 6px;
+  }
+
+  .product-card {
+    padding: 6px;
+  }
+
+  .product-card .product-meta {
+    min-height: 106px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .product-card .product-prices {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+
+  .product-card .product-meta h3 {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .bakery-hero {
+    width: 100%;
+    padding: 0 0 32px;
+  }
+
+  .bakery-intro {
+    padding-inline: 16px;
+  }
+
+  .bakery-values {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bakery-values span:nth-child(3) {
+    border-left: 0;
+  }
+
+  .footer-links {
+    grid-column: 1 / -1;
+  }
+}

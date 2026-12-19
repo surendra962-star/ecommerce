@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" role="img"><defs>
+<linearGradient id="bread" x2=".2" y2="1"><stop stop-color="#ffe0a0"/><stop offset=".48" stop-color="#d8913f"/><stop offset="1" stop-color="#934818"/></linearGradient>
+<linearGradient id="cookie" x2=".3" y2="1"><stop stop-color="#ffe2a1"/><stop offset=".55" stop-color="#d89a4b"/><stop offset="1" stop-color="#a45b27"/></linearGradient>
+<linearGradient id="cake" x2="0" y2="1"><stop stop-color="#fff3d5"/><stop offset="1" stop-color="#e7b57f"/></linearGradient>
+<linearGradient id="choc" x2=".8" y2="1"><stop stop-color="#945037"/><stop offset="1" stop-color="#482318"/></linearGradient>
+<linearGradient id="gold" x2=".2" y2="1"><stop stop-color="#fff0ae"/><stop offset=".5" stop-color="#d99a3d"/><stop offset="1" stop-color="#a55b25"/></linearGradient>
+<filter id="shadow" x="-30%" y="-40%" width="160%" height="190%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs><rect width="360" height="230" fill="#f3d7c5"/><ellipse cx="180" cy="179" rx="79" ry="12" fill="#542a16" opacity=".19" filter="url(#shadow)"/><g transform="translate(180 123) scale(1.18)">
+    <ellipse cy="43" rx="72" ry="19" fill="#e6c9a1"/><ellipse cy="39" rx="70" ry="17" fill="#fff5df"/>
+    <path d="M-54 -25 L-54 24 Q-51 43 0 44 Q50 42 54 24 L54 -25Z" fill="url(#cake)"/>
+    <path d="M-54 4 Q0 25 54 4 L54 13 Q0 35 -54 13Z" fill="#a65838"/>
+    <ellipse cy="-25" rx="54" ry="20" fill="#fff1d2" stroke="#e3b88c"/>
+    <path d="M-54 -25 Q-47 -15 -43 -9 Q-37 -1 -32 -13 Q-23 -16 -17 -9 Q-10 -1 -5 -11 Q4 -16 12 -9 Q22 0 27 -13 Q37 -17 42 -12 Q51 -7 54 -25 Q0 -4 -54 -25Z" fill="#fff2d6"/>
+    <g fill="#b9472a" stroke="#91361f" stroke-width="1.5"><path d="M-22 -35 q-13 -13 0 -18 q13 0 10 9z"/><path d="M0 -40 q-12 -15 0 -20 q14 2 12 10z"/><path d="M19 -31 q-10 -15 2 -20 q13 2 10 12z"/></g>
+    <g fill="#69823b"><path d="M-24 -52 l-4 -6 9 4 4 -5 -1 8z"/><path d="M-1 -59 l-5 -7 8 4 7 -5 -3 9z"/><path d="M20 -51 l-4 -6 9 4 5 -5 -2 8z"/></g></g></svg>
