@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: friends-bakery
+    runtime: node
+    plan: 0.5c-512mb
+    region: singapore
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: API_PORT
+        value: "10000"
+      - key: SQLITE_DB_PATH
+        value: /var/data/friends-bakery.sqlite
+      - key: LOCAL_MEDIA_DIR
+        value: /var/data/uploads
+    disk:
+      name: bakery-data
+      mountPath: /var/data
+      sizeGB: 1
